@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#24078e;
+    background:linear-gradient(135deg,#250e99,#8e5ee6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:650px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+h1{
+    margin-bottom:20px;
+    color:#080606;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.quote-box{
+    margin:25px 0;
+    padding:20px;
+    background:#f7f7f7;
+    border-left:6px solid #4e54c8;
+    border-radius:8px;
+    min-height:170px;
+}
+
+#quote{
+    font-size:22px;
+    color:#222;
+    line-height:1.6;
+}
+
+#author{
+    margin-top:20px;
+    color:#221e1e;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+    
+}
+
+button{
+    padding:12px 22px;
+    border:20px;
+    border-radius:20px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    transition:.3s;
+}
+
+#newQuote{
+    background:#16871a;
+
+}
+
+#copyQuote{
+    background:#1818d8;
+}
+
+button:hover{
+    opacity:.85;
+}
+
+#message{
+    color:green;
+    margin-top:15px;
+    font-weight:bold;
+}
